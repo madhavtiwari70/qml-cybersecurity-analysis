@@ -1,0 +1,7 @@
+# Verified working combination (Qiskit Pulse + fake_provider APIs used here
+# were removed/relocated in Qiskit 1.0+, so this is pinned deliberately).
+qiskit==0.45.3
+qiskit-terra==0.45.3
+numpy
+matplotlib
+gurobipy   # requires a Gurobi license (free academic license available)
